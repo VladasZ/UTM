@@ -1,0 +1,2 @@
+# The work folder of swift build for utm-view, made again by each build.
+skip = [".build"]

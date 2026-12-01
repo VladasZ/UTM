@@ -1,0 +1,13 @@
+{
+  "pins" : [
+    {
+      "identity" : "cocoaspice",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/utmapp/CocoaSpice.git",
+      "state" : {
+        "revision" : "e239fab0828ebafc3a5a973fa84039400d7ac703"
+      }
+    }
+  ],
+  "version" : 2
+}
